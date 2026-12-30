@@ -17,14 +17,14 @@
 
 ### Currently building
 
-**ResearchForge** helps me answer one question when I rerun an ML experiment — what changed? It keeps dataset splits, model settings and results together so I can compare runs.
+**[Folio](https://github.com/gauravchauhan13/folio-notebook)** is a study notebook that runs on your computer. Ask a question about your PDFs or lecture slides, then click a citation to jump back to the exact passage or slide.
 
 ### Selected projects
 
-- **SIF Sentinel AI** — Searches 16,000+ OSHA records for similar incidents and explains safety risk predictions.
-- **AI Image Detector** — Uses EfficientNet-B0 to distinguish AI-generated images from photographs.
-- **Evolved** — Manages student records with role-based access.
-- **Imcrypt** — A Node.js CLI published on npm for reversible XOR image transformations.
+- **[ResearchForge](https://github.com/gauravchauhan13/ResearchForge)** — Keeps papers, dataset versions, train/test splits and results together so I can compare ML experiments.
+- **[RoadGuard](https://github.com/gauravchauhan13/RoadGuard-Project23)** — Uses dashcam footage and GPS data to map pavement damage and prioritize repairs.
+- **[AI Image Detector](https://github.com/gauravchauhan13/AI-image-detector)** — Uses EfficientNet-B0 to distinguish AI-generated images from photographs.
+- **[Imcrypt](https://github.com/gauravchauhan13/imcrypt)** — A Node.js CLI published on npm for reversible XOR image transformations.
 
 ### My toolkit
 
